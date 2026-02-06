@@ -1,6 +1,9 @@
 import psutil
 
 def trace_memory():
+    """
+    This function checks the computer's memory usage.
+    """
     memory = psutil.virtual_memory()
     print(f"Uso de memória: {memory.percent}%")
     print(f"Memória total: {memory.total / 1024**3:.2f} GB")
